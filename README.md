@@ -22,7 +22,19 @@ CX_DB8 uses modern sentence embeddings to find the most relevant words, sentence
 
 ## Quick Start
 
-### Install with UV (recommended)
+### Try instantly with `uvx` (zero install)
+
+```bash
+uvx --from git+https://github.com/Hellisotherpeople/CX_DB8 cx-db8 demo
+```
+
+Or run on your own text file directly:
+
+```bash
+uvx --from git+https://github.com/Hellisotherpeople/CX_DB8 cx-db8 run --file evidence.txt --query "nuclear deterrence"
+```
+
+### Install with uv (recommended)
 
 ```bash
 uv tool install git+https://github.com/Hellisotherpeople/CX_DB8.git
