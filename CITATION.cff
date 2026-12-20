@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use CX_DB8 in your research, please cite the paper below."
+title: "CX_DB8: A Queryable Extractive Summarizer and Semantic Search Engine"
+type: software
+authors:
+  - family-names: "Roush"
+    given-names: "Allen"
+repository-code: "https://github.com/Hellisotherpeople/CX_DB8"
+license: "LicenseRef-MITNC-1.0"
+preferred-citation:
+  type: article
+  title: "CX_DB8: A Queryable Extractive Summarizer and Semantic Search Engine"
+  authors:
+    - family-names: "Roush"
+      given-names: "Allen"
+  year: 2020
+  identifiers:
+    - type: other
+      value: "arXiv:2012.03942"
+  url: "https://arxiv.org/abs/2012.03942"
